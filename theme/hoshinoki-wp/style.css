@@ -1,0 +1,22 @@
+/*
+Theme Name: ほしの木学習塾（移行デモ・架空）
+Description: Twenty Twenty-Four の子テーマ。旧サイトからの移行デモ用。301 リダイレクトとデモ表示を含む。
+Template: twentytwentyfour
+Version: 1.0.0
+Text Domain: hoshinoki-wp
+*/
+
+/* ---- デモ表示（ページの一番下に常に出す） ---- */
+.demo-bar {
+	margin-top: 40px;
+	background: #1d2b4f; color: #fff; text-align: center;
+	font-size: 13px; padding: 8px 10px;
+}
+
+/* ---- 移した本文の見た目をそろえる ---- */
+.wp-block-table table { width: 100%; }
+.wp-block-table th, .wp-block-table td { padding: .5em .8em; }
+
+/* お知らせの一覧（クエリループ）の題名を、本文に近い大きさにする */
+.wp-block-query .wp-block-post-title { font-size: 1.15rem; margin: .2em 0 .6em; }
+.wp-block-query .wp-block-post-date { font-size: .85rem; margin: 0; }

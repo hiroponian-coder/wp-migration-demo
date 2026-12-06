@@ -1,0 +1,89 @@
+[
+ {
+  "old": "index.html",
+  "slug": "home",
+  "order": 0,
+  "title": "ホーム",
+  "old_title": "ほしの木学習塾 - 地域の小・中学生のための学習塾",
+  "meta_description": "小学生・中学生のための少人数制の学習塾です。授業のご案内、料金、アクセスはこちら。",
+  "content": "<!-- wp:heading --><h2 class=\"wp-block-heading\">ようこそ</h2><!-- /wp:heading -->\n<!-- wp:paragraph --><p>ほしの木学習塾は、小学生・中学生のための少人数制の学習塾です。<br>学校の授業の「わからない」を、そのままにしない。それが私たちの一番の目標です。</p><!-- /wp:paragraph -->\n<!-- wp:image {\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{img:classroom.jpg}}\" alt=\"教室のイメージ\"/></figure><!-- /wp:image -->\n<!-- wp:paragraph --><p><strong>新学期の体験授業を受け付けています。</strong>お電話（000-0000-0000）でお気軽にどうぞ。</p><!-- /wp:paragraph -->\n<!--NEWS_LATEST-->",
+  "images": [
+   "classroom.jpg"
+  ]
+ },
+ {
+  "old": "about.html",
+  "slug": "about",
+  "order": 1,
+  "title": "塾について",
+  "old_title": "塾について | ほしの木学習塾",
+  "meta_description": "",
+  "content": "<!-- wp:paragraph --><p>1クラス最大6名の少人数制です。先生が全員の顔と進み具合を見ながら授業をします。</p><!-- /wp:paragraph -->\n<!-- wp:heading --><h2 class=\"wp-block-heading\">大切にしていること</h2><!-- /wp:heading -->\n<!-- wp:list --><ul class=\"wp-block-list\"><!-- wp:list-item --><li>テストの点数だけでなく、「自分でわかった」を増やすこと</li><!-- /wp:list-item --><!-- wp:list-item --><li>おうちの方への、月1回の学習状況のご連絡</li><!-- /wp:list-item --><!-- wp:list-item --><li>無理な勧誘をしないこと</li><!-- /wp:list-item --></ul><!-- /wp:list -->\n<!-- wp:heading --><h2 class=\"wp-block-heading\">沿革</h2><!-- /wp:heading -->\n<!-- wp:table --><figure class=\"wp-block-table\"><table><tbody><tr><td>2005年</td><td>開塾（小学生クラス）</td></tr><tr><td>2011年</td><td>中学生クラスを開設</td></tr><tr><td>2018年</td><td>自習室を新設</td></tr></tbody></table></figure><!-- /wp:table -->\n<!-- wp:paragraph --><p>※年・内容は架空のものです。</p><!-- /wp:paragraph -->",
+  "images": []
+ },
+ {
+  "old": "course.html",
+  "slug": "courses",
+  "order": 2,
+  "title": "コース案内",
+  "old_title": "コース案内 | ほしの木学習塾",
+  "meta_description": "小学生クラス・中学生クラス・自習室のコースを紹介します。",
+  "content": "<!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">小学生クラス（小3〜小6）</h3><!-- /wp:heading -->\n<!-- wp:paragraph --><p>算数・国語を中心に、週1回または週2回。学校の宿題のサポートもします。</p><!-- /wp:paragraph -->\n<!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">中学生クラス（中1〜中3）</h3><!-- /wp:heading -->\n<!-- wp:paragraph --><p>英語・数学・国語・理科・社会。定期テスト前は、追加の補習があります。</p><!-- /wp:paragraph -->\n<!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">自習室</h3><!-- /wp:heading -->\n<!-- wp:paragraph --><p>塾生は自由に使えます。先生が巡回して、質問に答えます。</p><!-- /wp:paragraph -->\n<!-- wp:paragraph --><p><a href=\"/fees/\">→ 料金はこちら</a></p><!-- /wp:paragraph -->",
+  "images": []
+ },
+ {
+  "old": "price.html",
+  "slug": "fees",
+  "order": 3,
+  "title": "授業料のご案内",
+  "old_title": "授業料のご案内 | ほしの木学習塾",
+  "meta_description": "",
+  "content": "<!-- wp:heading --><h2 class=\"wp-block-heading\">授業料（月額・税込）</h2><!-- /wp:heading -->\n<!-- wp:table --><figure class=\"wp-block-table\"><table><thead><tr><th>コース</th><th>週の回数</th><th>月額</th></tr></thead><tbody><tr><td>小学生クラス</td><td>週1回</td><td>8,000円</td></tr><tr><td>小学生クラス</td><td>週2回</td><td>14,000円</td></tr><tr><td>中学生クラス</td><td>週2回</td><td>16,000円</td></tr><tr><td>中学生クラス</td><td>週3回</td><td>22,000円</td></tr><tr><td>自習室（塾生以外）</td><td>自由</td><td>4,000円</td></tr></tbody></table></figure><!-- /wp:table -->\n<!-- wp:paragraph --><p>※金額は架空の例です。入会金・教材費は別にかかります。</p><!-- /wp:paragraph -->\n<!-- wp:paragraph --><p>冬期講習の料金は、お知らせのページをご覧ください。</p><!-- /wp:paragraph -->",
+  "images": []
+ },
+ {
+  "old": "teacher.html",
+  "slug": "teachers",
+  "order": 4,
+  "title": "講師紹介",
+  "old_title": "講師紹介 | ほしの木学習塾",
+  "meta_description": "塾の先生を紹介します。",
+  "content": "<!-- wp:media-text {\"mediaType\":\"image\",\"mediaWidth\":25,\"isStackedOnMobile\":true} --><div class=\"wp-block-media-text is-stacked-on-mobile\" style=\"grid-template-columns:25% auto\"><figure class=\"wp-block-media-text__media\"><img src=\"{{img:teacher_a.jpg}}\" alt=\"A先生の似顔絵（イラスト）\"/></figure><div class=\"wp-block-media-text__content\"><!-- wp:paragraph --><p><strong>A 先生（算数・数学）</strong></p><!-- /wp:paragraph --><!-- wp:paragraph --><p>「なぜそうなるのか」を、図を描いて説明します。</p><!-- /wp:paragraph --></div></div><!-- /wp:media-text -->\n<!-- wp:media-text {\"mediaType\":\"image\",\"mediaWidth\":25,\"isStackedOnMobile\":true} --><div class=\"wp-block-media-text is-stacked-on-mobile\" style=\"grid-template-columns:25% auto\"><figure class=\"wp-block-media-text__media\"><img src=\"{{img:teacher_b.jpg}}\" alt=\"B先生の似顔絵（イラスト）\"/></figure><div class=\"wp-block-media-text__content\"><!-- wp:paragraph --><p><strong>B 先生（国語・英語）</strong></p><!-- /wp:paragraph --><!-- wp:paragraph --><p>読むことと書くことを、一緒に少しずつ増やしていきます。</p><!-- /wp:paragraph --></div></div><!-- /wp:media-text -->\n<!-- wp:paragraph --><p>※人物・紹介文は架空です。</p><!-- /wp:paragraph -->",
+  "images": [
+   "teacher_a.jpg",
+   "teacher_b.jpg"
+  ]
+ },
+ {
+  "old": "news.html",
+  "slug": "news",
+  "order": 5,
+  "title": "お知らせ",
+  "old_title": "お知らせ | ほしの木学習塾",
+  "meta_description": "塾からのお知らせの一覧です。",
+  "content": "<!--NEWS_LIST-->",
+  "images": []
+ },
+ {
+  "old": "access.html",
+  "slug": "access",
+  "order": 6,
+  "title": "アクセス",
+  "old_title": "アクセス | ほしの木学習塾",
+  "meta_description": "",
+  "content": "<!-- wp:table --><figure class=\"wp-block-table\"><table><tbody><tr><td>住所</td><td>〇〇県△△市□□ 0-0-0（架空）</td></tr><tr><td>電話</td><td>000-0000-0000（架空）</td></tr><tr><td>授業時間</td><td>月〜金 16:00〜21:00 ／ 土 13:00〜18:00</td></tr><tr><td>お休み</td><td>日曜・祝日</td></tr></tbody></table></figure><!-- /wp:table -->\n<!-- wp:image {\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{img:map.gif}}\" alt=\"案内図\"/></figure><!-- /wp:image -->\n<!-- wp:paragraph --><p>最寄りのバス停から徒歩3分です。</p><!-- /wp:paragraph -->",
+  "images": [
+   "map.gif"
+  ]
+ },
+ {
+  "old": "contact.html",
+  "slug": "contact",
+  "order": 7,
+  "title": "お問い合わせ",
+  "old_title": "お問い合わせ | ほしの木学習塾",
+  "meta_description": "体験授業・入塾のお問い合わせは、お電話またはメールで。",
+  "content": "<!-- wp:paragraph --><p>体験授業・入塾のご相談は、お電話またはメールでどうぞ。</p><!-- /wp:paragraph -->\n<!-- wp:paragraph --><p>電話：000-0000-0000（架空）<br>メール：info@example.invalid（架空）</p><!-- /wp:paragraph -->",
+  "images": []
+ }
+]

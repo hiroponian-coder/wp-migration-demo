@@ -1,0 +1,25 @@
+# 旧サイト → WordPress の 301 リダイレクト（url-map.csv から自動で作成）
+# 使い方: WordPress の .htaccess の「# BEGIN WordPress」より【前】に貼る。
+# ※ Apache（mod_alias）用。Nginx のときは server の設定に書く（下に例）。
+<IfModule mod_alias.c>
+Redirect 301 /index.html /
+Redirect 301 /about.html /about/
+Redirect 301 /course.html /courses/
+Redirect 301 /price.html /fees/
+Redirect 301 /teacher.html /teachers/
+Redirect 301 /news.html /news/
+Redirect 301 /access.html /access/
+Redirect 301 /contact.html /contact/
+Redirect 301 /cgi-bin/mail.cgi /contact/
+</IfModule>
+
+# --- Nginx の場合の例（server { } の中）---
+# rewrite ^/index\.html$ / permanent;
+# rewrite ^/about\.html$ /about/ permanent;
+# rewrite ^/course\.html$ /courses/ permanent;
+# rewrite ^/price\.html$ /fees/ permanent;
+# rewrite ^/teacher\.html$ /teachers/ permanent;
+# rewrite ^/news\.html$ /news/ permanent;
+# rewrite ^/access\.html$ /access/ permanent;
+# rewrite ^/contact\.html$ /contact/ permanent;
+# rewrite ^/cgi-bin/mail\.cgi$ /contact/ permanent;

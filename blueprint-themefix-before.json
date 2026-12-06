@@ -1,0 +1,52 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "そよかぜ整体院（架空）テーマ改修デモ（Before 直す前）",
+    "description": "Twenty Twenty-Four の子テーマで、表示崩れ・ヘッダーのボタン・お知らせの一覧・フォームの見た目を直す例。架空の整体院です。",
+    "author": "ミハトWEB制作"
+  },
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "features": {
+    "networking": true
+  },
+  "login": true,
+  "steps": [
+    {
+      "step": "setSiteLanguage",
+      "language": "ja"
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/mu-plugins/demo-bar.php",
+      "data": "<?php add_action('wp_footer', function () { echo '<div style=\"margin-top:40px;background:#1d2b4f;color:#fff;text-align:center;font-size:13px;padding:6px 10px\">デモサイト（架空の整体院です。実在の団体とは関係ありません）</div>'; });"
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "wordpress.org/themes",
+        "slug": "twentytwentyfour"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/hiroponian-coder/wp-migration-demo/main/soyokaze-child.zip"
+      },
+      "options": {
+        "activate": false
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-load.php'; require get_theme_root() . '/soyokaze-child/inc/setup.php';"
+    }
+  ]
+}

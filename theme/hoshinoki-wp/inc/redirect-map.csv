@@ -1,0 +1,11 @@
+old_path,new_path,note
+/,/,トップ（変更なし）
+/index.html,/,トップの旧 URL
+/about.html,/about/,
+/course.html,/courses/,ページ名を「コース」から「コース案内」の URL に変更
+/price.html,/fees/,
+/teacher.html,/teachers/,
+/news.html,/news/,
+/access.html,/access/,
+/contact.html,/contact/,
+/cgi-bin/mail.cgi,/contact/,旧メールフォーム。動かなくなっているため、案内ページへ
