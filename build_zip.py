@@ -11,7 +11,7 @@ shutil.rmtree(theme / "seed" / "images", ignore_errors=True)
 shutil.copytree(root / "old-site" / "images", theme / "seed" / "images")
 shutil.copy(root / "migration" / "url-map.csv", theme / "inc" / "redirect-map.csv")
 shutil.copy(root / "migration" / "meta-additions.csv", theme / "seed" / "meta-additions.csv")
-for name in ("hoshinoki-wp", "soyokaze-child"):   # 移行デモのテーマ / 改修デモの子テーマ
+for name in ("hoshinoki-wp", "naginoki-child"):   # 移行デモのテーマ / 改修デモの子テーマ
     src = root / "theme" / name
     out = root / f"{name}.zip"
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:

@@ -4,6 +4,8 @@
 
 制作：ミハトWEB制作 ／ English summary is below.
 
+**この見本で分かること：** 古い HTML サイトを、**旧 URL を失わずに** WordPress へ移して引き渡す流れ（対応表・301・抜け漏れの確認表・担当者向けマニュアル）と、既存テーマを**親を触らず子テーマだけ**で直す流れ（スマホの崩れ・ボタン・一覧・フォーム）を、実際に動くサイトと Before/After の画面写真で見られます。
+
 | | 見本 | 解決すること |
 |---|---|---|
 | 1 | **古い静的 HTML サイトを WordPress に移す** | 旧サイトの URL を引き継ぐ（301）、抜け漏れを確認表で確かめる、担当者が自分で更新できるようにする |
@@ -68,7 +70,7 @@ WordPress Playground のローカル版（`@wp-playground/cli`、WordPress 最�
 
 ## 見本2：既存テーマを子テーマで直す
 
-架空の整体院「そよかぜ整体院」を、Twenty Twenty-Four の**子テーマ**で直しました。**親テーマのファイルは一切直していません。**（理由は [`docs/changes.md`](docs/changes.md)）
+架空の整体院「凪ノ木整体院」を、Twenty Twenty-Four の**子テーマ**で直しました。**親テーマのファイルは一切直していません。**（理由は [`docs/changes.md`](docs/changes.md)）
 
 | | Before（直す前） | After（直した後） |
 |---|---|---|
@@ -77,7 +79,7 @@ WordPress Playground のローカル版（`@wp-playground/cli`、WordPress 最�
 | スマホ：お問い合わせ（フォームがはみ出す） | ![](docs/themefix/contact-sp-before.png) | ![](docs/themefix/contact-sp-after.png) |
 | PC：ホーム（ヘッダーのボタン、お知らせの一覧） | ![](docs/themefix/home-pc-before.png) | ![](docs/themefix/home-pc-after.png) |
 
-どのファイルの何を直したかは、**[`docs/changes.md`](docs/changes.md)**（変更点の表）。直した所は、すべて [`theme/soyokaze-child/`](theme/soyokaze-child/) の中です。
+どのファイルの何を直したかは、**[`docs/changes.md`](docs/changes.md)**（変更点の表）。直した所は、すべて [`theme/naginoki-child/`](theme/naginoki-child/) の中です。
 
 ### 限界（正直に）
 
@@ -93,11 +95,11 @@ WordPress Playground のローカル版（`@wp-playground/cli`、WordPress 最�
 blueprint-migration.json            見本1を Playground で開く設定
 blueprint-themefix-before.json      見本2（直す前）
 blueprint-themefix-after.json       見本2（直した後）
-hoshinoki-wp.zip / soyokaze-child.zip   テーマ（blueprint が読み込む。build_zip.py で作る）
+hoshinoki-wp.zip / naginoki-child.zip   テーマ（blueprint が読み込む。build_zip.py で作る）
 old-site/                           見本1：旧サイト（架空の静的 HTML）
 migration/                          対応表・リダイレクト・確認表・変換の記録
 theme/hoshinoki-wp/                 見本1のテーマ（子テーマ。リダイレクトを含む）
-theme/soyokaze-child/               見本2の子テーマ
+theme/naginoki-child/               見本2の子テーマ
 docs/                               マニュアル・画面写真・変更点
 tools/                              変換・確認・リダイレクト生成のスクリプト
 build_zip.py / build_manual.py      zip とマニュアル PDF を作り直す
@@ -115,7 +117,16 @@ python tools/check_migration.py http://127.0.0.1:9400                # 確認表
 
 ---
 
+## ライセンス
+
+テーマ・コードは GPL v2 以降（親の Twenty Twenty-Four の派生のため）。画像・画面写真・マニュアルは、このデモのために作った架空のものです。詳しくは [`LICENSE`](LICENSE)。
+
+---
+
 ## English summary
+
+Open in your browser (WordPress Playground, no install; first load takes 1–2 minutes):
+[Migration demo](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/hiroponian-coder/wp-migration-demo/main/blueprint-migration.json) · [Theme fix: Before](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/hiroponian-coder/wp-migration-demo/main/blueprint-themefix-before.json) · [Theme fix: After](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/hiroponian-coder/wp-migration-demo/main/blueprint-themefix-after.json)
 
 Two WordPress sample projects for a **fictional** cram school and a **fictional** clinic (no real companies, people or contacts; a "demo" bar is always shown). Both open in your browser via WordPress Playground (links above, ~1–2 min on first load, no install).
 

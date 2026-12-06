@@ -7,7 +7,7 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-if ( get_option( 'soyokaze_seeded' ) ) {
+if ( get_option( 'naginoki_seeded' ) ) {
 	return;
 }
 // blueprint は未ログインで動くため、HTML の自動除去（kses）を止める。さもないと form・input が消える
@@ -16,13 +16,13 @@ require_once ABSPATH . 'wp-admin/includes/file.php';
 require_once ABSPATH . 'wp-admin/includes/media.php';
 require_once ABSPATH . 'wp-admin/includes/image.php';
 
-update_option( 'blogname', 'そよかぜ整体院（デモ）' );
+update_option( 'blogname', '凪ノ木整体院（デモ）' );
 update_option( 'blogdescription', '' );
 update_option( 'timezone_string', 'Asia/Tokyo' );
 update_option( 'permalink_structure', '/%postname%/' );
 
 // ヒーロー画像
-$src = get_theme_root() . '/soyokaze-child/seed/hero.jpg';
+$src = get_theme_root() . '/naginoki-child/seed/hero.jpg';
 $tmp = wp_tempnam( 'hero.jpg' );
 copy( $src, $tmp );
 $att  = media_handle_sideload( array( 'name' => 'hero.jpg', 'tmp_name' => $tmp ), 0 );
@@ -84,4 +84,4 @@ foreach ( get_posts( array( 'post_type' => 'page', 'name' => 'sample-page', 'num
 	wp_delete_post( $s->ID, true );
 }
 flush_rewrite_rules();
-update_option( 'soyokaze_seeded', 1 );
+update_option( 'naginoki_seeded', 1 );

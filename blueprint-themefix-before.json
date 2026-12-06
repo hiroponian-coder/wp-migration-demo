@@ -1,7 +1,7 @@
 {
   "$schema": "https://playground.wordpress.net/blueprint-schema.json",
   "meta": {
-    "title": "そよかぜ整体院（架空）テーマ改修デモ（Before 直す前）",
+    "title": "凪ノ木整体院（架空）テーマ改修デモ（Before 直す前）",
     "description": "Twenty Twenty-Four の子テーマで、表示崩れ・ヘッダーのボタン・お知らせの一覧・フォームの見た目を直す例。架空の整体院です。",
     "author": "ミハトWEB制作"
   },
@@ -38,7 +38,7 @@
       "step": "installTheme",
       "themeData": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/hiroponian-coder/wp-migration-demo/main/soyokaze-child.zip"
+        "url": "https://raw.githubusercontent.com/hiroponian-coder/wp-migration-demo/main/naginoki-child.zip"
       },
       "options": {
         "activate": false
@@ -46,7 +46,7 @@
     },
     {
       "step": "runPHP",
-      "code": "<?php require '/wordpress/wp-load.php'; require get_theme_root() . '/soyokaze-child/inc/setup.php';"
+      "code": "<?php require '/wordpress/wp-load.php'; require get_theme_root() . '/naginoki-child/inc/setup.php';"
     }
   ]
 }

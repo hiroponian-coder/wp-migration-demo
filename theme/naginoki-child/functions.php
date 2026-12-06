@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 add_action( 'wp_enqueue_scripts', function () {
-	wp_enqueue_style( 'soyokaze-child', get_stylesheet_uri(), array(), wp_get_theme()->get( 'Version' ) );
+	wp_enqueue_style( 'naginoki-child', get_stylesheet_uri(), array(), wp_get_theme()->get( 'Version' ) );
 } );
 
 add_filter( 'render_block_core_button', function ( $html ) {

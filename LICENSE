@@ -1,0 +1,13 @@
+ライセンス / License
+
+1. テーマ（theme/ の中、hoshinoki-wp.zip、naginoki-child.zip）と PHP・CSS・スクリプト
+   GNU General Public License v2 or later（GPL-2.0-or-later）。
+   親テーマ Twenty Twenty-Four（GPL v2 以降）の子テーマで、parts/header.html は親のファイルをもとにしています。
+   全文: https://www.gnu.org/licenses/gpl-2.0.html
+
+2. 画像（old-site/images、theme/*/seed の画像、docs/ の画面写真）と文章（マニュアル・説明文）
+   すべて、このデモのために作った架空のものです。ポートフォリオとしての閲覧・参照は自由です。
+   実在の団体・人物とは関係ありません。無断で他の用途（広告・商用の再配布など）には使わないでください。
+
+The theme and code are GPL-2.0-or-later (derivative of Twenty Twenty-Four). Images, screenshots and documents are
+original fictional material made for this demo, free to view; please do not reuse them commercially.
